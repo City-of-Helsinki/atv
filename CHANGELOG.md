@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.12](https://github.com/City-of-Helsinki/atv/compare/atv-v2.2.11...atv-v2.2.12) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([06d9c7b](https://github.com/City-of-Helsinki/atv/commit/06d9c7bb4013ef6b3a6058237ecabef8d9aea936))
+
 ## [2.2.11](https://github.com/City-of-Helsinki/atv/compare/atv-v2.2.10...atv-v2.2.11) (2026-11-10)
 
 
