@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.13](https://github.com/City-of-Helsinki/atv/compare/atv-v2.2.12...atv-v2.2.13) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([023a850](https://github.com/City-of-Helsinki/atv/commit/023a850c32e0f86d7abf878ebc2d1cc9c7c8ce15))
+
 ## [2.2.12](https://github.com/City-of-Helsinki/atv/compare/atv-v2.2.11...atv-v2.2.12) (2026-12-15)
 
 
